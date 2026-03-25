@@ -1,4 +1,4 @@
-from .models import Email
+from env.models import Email
 
 TASKS = [
     {

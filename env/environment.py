@@ -1,7 +1,7 @@
 import random
-from .models import Observation, Action, Reward
-from .tasks import TASKS
-from .graders import grade_action
+from env.models import Observation, Action, Reward
+from env.tasks import TASKS
+from env.graders import grade_action
 
 class EmailTriageEnv:
 
