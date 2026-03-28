@@ -122,7 +122,6 @@ docker run -p 7860:7860 -e OPENAI_API_KEY=your_key email-triage-env
 openenv validate .
 ```
 
----
 
 ## 📁 Project Structure
 
